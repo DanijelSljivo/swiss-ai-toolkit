@@ -5,13 +5,19 @@
   },
   "metadata": {
     "description": "Claude-Plugins für Schweizer Texte und Abläufe",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "swiss-copy-core",
       "source": "./plugins/swiss-copy-core",
       "description": "Schweizer Hochdeutsch schreiben und prüfen: ss, Schweizer Wortwahl, Formate, Tonalität, Korrespondenz",
+      "version": "0.1.0"
+    },
+    {
+      "name": "swiss-qr-bill",
+      "source": "./plugins/swiss-qr-bill",
+      "description": "Schweizer QR-Rechnungen erstellen, prüfen und lesen: QR-IBAN, QR-Referenz, Creditor-Referenz und Swiss-QR-Code-Datensatz nach SIX IG QR-bill 2.4",
       "version": "0.1.0"
     }
   ]
