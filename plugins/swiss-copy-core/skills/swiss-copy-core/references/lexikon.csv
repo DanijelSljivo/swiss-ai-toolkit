@@ -1,0 +1,263 @@
+formen,ch,stufe,kontext,hinweis
+Sahne|Sahnen,Rahm,1,Küche,
+Schlagsahne,Schlagrahm,1,Küche,
+Kaffeesahne,Kaffeerahm,1,Küche,
+Sahnesauce|Sahnesaucen|Sahnesosse|Sahnesossen,Rahmsauce,1,Küche,
+Schmand,Sauerrahm,1,Küche,
+Hähnchen|Hähnchens,Poulet,1,Küche,
+Hähnchenbrust|Hähnchenbrüste,Pouletbrust,1,Küche,
+Hähnchenschenkel|Hähnchenkeule|Hähnchenkeulen,Pouletschenkel,1,Küche,
+Hähnchenflügel,Pouletflügel,1,Küche,
+Hähnchenfleisch,Pouletfleisch,1,Küche,
+Brathähnchen|Brathähnchens,Grillpoulet,1,Küche,
+grillen|grillst|grillt|grillte|grillten|gegrillt|gegrillte|gegrillten|gegrillter|gegrilltes,grillieren,1,Küche,Grill bleibt korrekt; «Grillen» als Insekten mit de-ch-ignore markieren
+Eiscreme|Eiscremes,Glace,1,Küche,«Eis» allein ist mehrdeutig und fehlt bewusst
+Speiseeis,Glace,2,Küche,im Lebensmittelrecht bleibt die Sachbezeichnung Speiseeis (VLpH Art. 17 und 19)
+Eistüte|Eistüten,Cornet,1,Küche,
+Eisbecher,Coupe,2,Küche,
+Semmel|Semmeln|Schrippe|Schrippen,Brötli,1,Küche,Brötchen ist ebenfalls korrekt
+Brötchen,Brötli,2,Küche,Brötchen ist in der Schweiz verständlich
+Stulle|Stullen,Sandwich,1,Küche,je nach Sache auch Butterbrot
+Abendbrot,Abendessen,1,Alltag,auch Nachtessen
+Eierkuchen,Omelette,2,Küche,in der Schweiz die Omelette; Plural Omeletten
+Kartoffelbrei,Kartoffelstock,1,Küche,auch Kartoffelpüree
+Pellkartoffeln,Schalenkartoffeln,2,Küche,
+Möhre|Möhren|Mohrrübe|Mohrrüben,Karotte,1,Küche,auch Rüebli
+Apfelsine|Apfelsinen,Orange,1,Küche,
+Porree,Lauch,1,Küche,
+Feldsalat,Nüsslisalat,2,Küche,
+Rotkohl,Rotkabis,2,Küche,
+Weisskohl,Weisskabis,2,Küche,
+Wirsing,Wirz,2,Küche,
+Paprikaschote|Paprikaschoten,Peperoni,1,Küche,das Gewürz heisst auch in der Schweiz Paprika
+Zucchini,Zucchetti,2,Küche,
+Pfifferling|Pfifferlinge|Pfifferlingen,Eierschwämmli,2,Küche,
+Blaubeere|Blaubeeren,Heidelbeere,2,Küche,
+Mostrich,Senf,1,Küche,
+Marmelade|Marmeladen,Konfitüre,2,Küche,
+Plätzchen,Guetzli,2,Küche,Plätzchen im Sinn von kleiner Platz bleibt korrekt
+Keks|Kekse|Kekses|Keksen,Guetzli,2,Küche,
+Würstchen|Würstchens,Würstli,2,Küche,
+Schweinebraten|Schweinebratens,Schweinsbraten,2,Küche,
+Schweinefilet|Schweinefilets,Schweinsfilet,2,Küche,
+Schweineschnitzel,Schweinsschnitzel,2,Küche,
+Pute|Puten,Trute,2,Küche,
+Putenbrust,Trutenbrust,2,Küche,
+Brühe|Brühen,Bouillon,2,Küche,
+Gemüsebrühe,Gemüsebouillon,2,Küche,
+Hühnerbrühe,Hühnerbouillon,2,Küche,
+Fleischbrühe,Fleischbouillon,2,Küche,
+Spätzle,Spätzli,2,Küche,
+Hefezopf|Hefezöpfe,Zopf,2,Küche,
+Sosse|Sossen,Sauce,2,Küche,die Schreibung mit Eszett meldet das Script ohnehin
+Majonäse,Mayonnaise,2,Küche,
+Büfett|Büfetts|Büffet|Büffets,Buffet,2,Küche,
+Nachtisch|Nachtische,Dessert,2,Küche,
+Schneebesen,Schwingbesen,2,Küche,
+Nudelholz,Wallholz,2,Küche,
+lecker|leckere|leckerem|leckeren|leckerer|leckeres,fein,2,Küche,
+Brotzeit,Zwischenverpflegung,2,Alltag,umgangssprachlich auch Znüni oder Zvieri
+Kneipe|Kneipen,Beiz,2,Alltag,
+Gaststätte|Gaststätten,Restaurant,2,Alltag,auch Wirtschaft
+Fleischer|Fleischers|Fleischern|Schlachter|Schlachters|Schlachtern,Metzger,1,Handel,auch Familien- oder Firmenname: de-ch-ignore
+Fleischerei|Fleischereien|Schlachterei|Schlachtereien,Metzgerei,1,Handel,
+parken|parke|parkst|parkt|parkte|parkten|geparkt|parkend|parkende|parkenden,parkieren,1,Verkehr,Parkplatz und Parkhaus bleiben korrekt
+einparken|eingeparkt,einparkieren,1,Verkehr,
+Fahrrad|Fahrrads|Fahrrades|Fahrräder|Fahrrädern,Velo,2,Verkehr,Fahrrad steht auch in Schweizer Gesetzestexten
+Fahrradfahrer|Fahrradfahrers|Fahrradfahrern,Velofahrer,2,Verkehr,
+Fahrradfahrerin|Fahrradfahrerinnen,Velofahrerin,2,Verkehr,
+Fahrradweg|Fahrradwege|Fahrradwegen,Veloweg,2,Verkehr,Radweg ist auch in der Schweiz Fachbegriff
+Fahrradhelm|Fahrradhelme,Velohelm,2,Verkehr,
+radeln|radle|radelst|radelt|radelte|radelten|geradelt,Velo fahren,2,Verkehr,
+Radtour|Radtouren,Velotour,2,Verkehr,
+Strassenbahn|Strassenbahnen,Tram,2,Verkehr,in der Schweiz «das Tram»; Rechtstexte (VRV Art. 25 und 45) verwenden Strassenbahn
+Bahnsteig|Bahnsteigs|Bahnsteiges|Bahnsteige|Bahnsteigen,Perron,1,Verkehr,
+Fahrkarte|Fahrkarten|Fahrschein|Fahrscheins|Fahrscheine,Billett,1,Verkehr,amtlich auch Fahrausweis
+Fahrkartenautomat|Fahrkartenautomaten,Billettautomat,1,Verkehr,
+Fahrkartenschalter,Billettschalter,1,Verkehr,
+Rückfahrkarte|Rückfahrkarten,Retourbillett,1,Verkehr,
+Monatskarte|Monatskarten,Monatsabonnement,2,Verkehr,
+Schaffner|Schaffners|Schaffnern,Kondukteur,1,Verkehr,bei der SBB auch Zugbegleiter; auch Familien- oder Firmenname: de-ch-ignore
+Schaffnerin|Schaffnerinnen,Kondukteurin,1,Verkehr,
+Bürgersteig|Bürgersteigs|Bürgersteiges|Bürgersteige|Bürgersteigen|Gehsteig|Gehsteigs|Gehsteige|Gehsteigen,Trottoir,1,Verkehr,
+Zebrastreifen,Fussgängerstreifen,2,Verkehr,umgangssprachlich auch in der Schweiz verbreitet
+Führerschein|Führerscheins|Führerscheine|Führerscheinen,Führerausweis,1,Verkehr,
+Pkw|Pkws,Personenwagen,1,Verkehr,
+Lkw|Lkws,Lastwagen,1,Verkehr,
+Kfz,Motorfahrzeug,1,Verkehr,
+Kraftfahrzeug|Kraftfahrzeugs|Kraftfahrzeuges|Kraftfahrzeuge|Kraftfahrzeugen,Motorfahrzeug,1,Verkehr,
+Nummernschild|Nummernschilds|Nummernschilder|Nummernschildern,Kontrollschild,2,Verkehr,
+Kreisverkehr|Kreisverkehrs|Kreisverkehre,Kreisel,2,Verkehr,amtlich Kreisverkehrsplatz
+Ampel|Ampeln,Lichtsignal,2,Verkehr,Ampel ist in der Schweiz verbreitet
+Strafzettel|Strafzetteln,Busse,2,Verkehr,
+Knöllchen,Busse,2,Verkehr,Knöllchen als kleine Knolle bleibt korrekt
+Tiefgarage|Tiefgaragen,Einstellhalle,2,Wohnen,Tiefgarage ist in der Schweiz ebenfalls üblich
+Tretroller|Tretrollern,Trottinett,1,Verkehr,
+Autowerkstatt|Autowerkstätten,Garage,2,Handel,
+campen|campe|campst|campt|campte|campten|gecampt,campieren,2,Alltag,
+Abitur|Abiturs,Matura,1,Schule,
+Abiturzeugnis|Abiturzeugnisse,Maturazeugnis,1,Schule,
+Abiturient|Abiturienten,Maturand,1,Schule,
+Abiturientin|Abiturientinnen,Maturandin,1,Schule,
+Grundschule|Grundschulen,Primarschule,1,Schule,
+Grundschüler|Grundschülern,Primarschüler,1,Schule,
+Grundschülerin|Grundschülerinnen,Primarschülerin,1,Schule,
+Grundschullehrer|Grundschullehrern,Primarlehrer,1,Schule,
+Grundschullehrerin|Grundschullehrerinnen,Primarlehrerin,1,Schule,
+Klassenarbeit|Klassenarbeiten,Prüfung,1,Schule,
+Klausur|Klausuren,Prüfung,2,Schule,Klausur im Sinn von Rückzug bleibt korrekt
+Klassenfahrt|Klassenfahrten,Klassenlager,1,Schule,eintägig: Schulreise
+Schulstunde|Schulstunden,Lektion,2,Schule,
+Schulranzen,Schulthek,2,Schule,
+Federmäppchen,Etui,2,Schule,auch Schreibetui
+Schulhof|Schulhofs|Schulhöfe,Pausenplatz,2,Schule,
+Mathe,Mathematik,2,Schule,
+sitzenbleiben|sitzengeblieben,repetieren,2,Schule,
+Berufsschule|Berufsschulen,Berufsfachschule,2,Schule,
+Kindertagesstätte|Kindertagesstätten,Kinderkrippe,2,Schule,Kita ist auch in der Schweiz üblich
+Azubi|Azubis,Lernender,1,Arbeit,
+Auszubildender|Auszubildende|Auszubildenden,Lernender,2,Arbeit,Lernender für die Berufslehre; allgemein für Personen in Ausbildung korrekt
+Ausbilder|Ausbilders|Ausbildern,Berufsbildner,2,Arbeit,
+Ausbildungsvertrag|Ausbildungsverträge,Lehrvertrag,2,Arbeit,
+Ausbildungsplatz|Ausbildungsplätze,Lehrstelle,2,Arbeit,
+Gesellenprüfung|Gesellenprüfungen,Lehrabschlussprüfung,1,Arbeit,heute Qualifikationsverfahren
+Gesellenbrief|Gesellenbriefe,Fähigkeitszeugnis,1,Arbeit,eidgenössisches Fähigkeitszeugnis EFZ
+Urlaub|Urlaubs|Urlaube,Ferien,2,Arbeit,Urlaub im Militär sowie bei Mutterschafts- oder unbezahltem Urlaub korrekt
+Urlaubstag|Urlaubstage|Urlaubstagen,Ferientag,2,Arbeit,
+Urlaubsanspruch,Ferienanspruch,2,Arbeit,
+Gehalt|Gehalts|Gehälter|Gehältern,Lohn,2,Arbeit,auch Salär; Gehalt im Sinn von Anteil bleibt korrekt
+Gehaltsabrechnung|Gehaltsabrechnungen,Lohnabrechnung,2,Arbeit,
+Gehaltserhöhung|Gehaltserhöhungen,Lohnerhöhung,2,Arbeit,
+Arbeitsamt|Arbeitsamts|Arbeitsamtes,RAV,2,Arbeit,Regionales Arbeitsvermittlungszentrum; das Taggeld zahlt die Arbeitslosenkasse
+Arbeitslosengeld|Arbeitslosengelds|Arbeitslosengeldes,Arbeitslosenentschädigung,2,Arbeit,
+Kurzarbeitergeld,Kurzarbeitsentschädigung,1,Arbeit,
+Krankengeld|Krankengelds|Krankengeldes,Krankentaggeld,1,Arbeit,
+Kindergeld|Kindergelds|Kindergeldes,Kinderzulage,1,Arbeit,auch Familienzulage
+Mutterschaftsgeld,Mutterschaftsentschädigung,1,Arbeit,
+Lohnsteuerbescheinigung|Lohnsteuerbescheinigungen,Lohnausweis,1,Arbeit,
+Krankschreibung|Krankschreibungen,Arztzeugnis,2,Arbeit,
+Arbeitsunfähigkeitsbescheinigung|Arbeitsunfähigkeitsbescheinigungen,Arztzeugnis,1,Arbeit,
+Abfindung|Abfindungen,Abgangsentschädigung,2,Arbeit,
+Tarifvertrag|Tarifvertrags|Tarifverträge,Gesamtarbeitsvertrag,2,Arbeit,
+Aufsichtsrat|Aufsichtsrats|Aufsichtsräte,Verwaltungsrat,2,Arbeit,nur bei Schweizer Unternehmen; Gremien nicht gleichbedeutend
+Hauptversammlung|Hauptversammlungen,Generalversammlung,2,Arbeit,bei Schweizer AG
+Kostenvoranschlag|Kostenvoranschläge,Offerte,2,Handel,
+Klempner|Klempners|Klempnern,Sanitärinstallateur,1,Handel,Dachrinnen und Bleche: Spengler
+Fliesenleger|Fliesenlegers|Fliesenlegern,Plattenleger,1,Handel,
+Fliese|Fliesen,Platte,2,Wohnen,auch Plättli
+Schornsteinfeger|Schornsteinfegers|Schornsteinfegern,Kaminfeger,1,Handel,
+Schornstein|Schornsteins|Schornsteine,Kamin,2,Wohnen,
+Tischler|Tischlers|Tischlern,Schreiner,1,Handel,auch Familien- oder Firmenname: de-ch-ignore
+Tischlerin|Tischlerinnen,Schreinerin,1,Handel,
+Tischlerei|Tischlereien,Schreinerei,1,Handel,
+Friseur|Friseurs|Friseure|Friseuren|Frisör|Frisörs|Frisöre|Frisören,Coiffeur,1,Handel,
+Friseurin|Friseurinnen|Frisörin|Frisörinnen,Coiffeuse,1,Handel,
+Friseursalon|Friseursalons,Coiffeursalon,1,Handel,
+Hausmeister|Hausmeisters|Hausmeistern,Hauswart,1,Wohnen,
+Hausmeisterin|Hausmeisterinnen,Hauswartin,1,Wohnen,
+Krankenhaus|Krankenhauses|Krankenhäuser|Krankenhäusern,Spital,1,Gesundheit,
+Krankenhausaufenthalt|Krankenhausaufenthalte,Spitalaufenthalt,1,Gesundheit,
+Notaufnahme|Notaufnahmen,Notfallstation,2,Gesundheit,
+Krankenschwester|Krankenschwestern,Pflegefachfrau,2,Gesundheit,
+Krankenpfleger|Krankenpflegern,Pflegefachmann,2,Gesundheit,
+Rettungswagen|Krankenwagen,Ambulanz,2,Gesundheit,
+Altenheim|Altenheime|Altenheimen,Altersheim,1,Gesundheit,auch Alterszentrum
+Arzthelferin|Arzthelferinnen,Praxisassistentin,1,Gesundheit,medizinische Praxisassistentin MPA
+Personalausweis|Personalausweises|Personalausweise,Identitätskarte,1,Verwaltung,
+Einwohnermeldeamt|Einwohnermeldeamts|Meldeamt|Bürgeramt|Bürgeramts|Bürgerämter,Einwohnerkontrolle,1,Verwaltung,
+Meldebescheinigung|Meldebescheinigungen,Wohnsitzbestätigung,1,Verwaltung,
+Standesamt|Standesamts|Standesämter,Zivilstandsamt,2,Verwaltung,
+Standesbeamter|Standesbeamte|Standesbeamten,Zivilstandsbeamter,2,Verwaltung,
+Familienstand|Familienstands|Familienstandes,Zivilstand,1,Verwaltung,
+Finanzamt|Finanzamts|Finanzamtes|Finanzämter,Steueramt,1,Verwaltung,auch Steuerverwaltung
+Steuerbescheid|Steuerbescheids|Steuerbescheide,Veranlagungsverfügung,2,Verwaltung,
+Bürgermeister|Bürgermeisters|Bürgermeistern,Gemeindepräsident,2,Verwaltung,in Städten Stadtpräsident; für ausländische Gemeinden bleibt Bürgermeister korrekt
+Bürgermeisterin|Bürgermeisterinnen,Gemeindepräsidentin,2,Verwaltung,in Städten Stadtpräsidentin; für ausländische Gemeinden bleibt Bürgermeister korrekt
+Bundesland|Bundeslandes|Bundeslands|Bundesländer|Bundesländern,Kanton,2,Verwaltung,nur bei Schweizer Bezug
+Landkreis|Landkreises|Landkreise|Landkreisen,Bezirk,2,Verwaltung,nur bei Schweizer Bezug
+Landtag|Landtags|Landtage,Kantonsrat,2,Verwaltung,nur bei Schweizer Bezug; je nach Kanton Grosser Rat
+Kommune|Kommunen,Gemeinde,2,Verwaltung,
+Polizeirevier|Polizeireviere|Polizeiwache|Polizeiwachen,Polizeiposten,2,Verwaltung,
+Baugenehmigung|Baugenehmigungen,Baubewilligung,1,Verwaltung,
+Bauantrag|Bauantrags|Bauanträge,Baugesuch,1,Verwaltung,
+Aufenthaltstitel,Aufenthaltsbewilligung,1,Verwaltung,
+Aufenthaltserlaubnis,Aufenthaltsbewilligung,2,Verwaltung,
+Arbeitserlaubnis,Arbeitsbewilligung,2,Verwaltung,
+Wahlbenachrichtigung|Wahlbenachrichtigungen,Stimmrechtsausweis,1,Verwaltung,
+Wahlberechtigte|Wahlberechtigten,Stimmberechtigte,2,Verwaltung,
+Volksentscheid|Volksentscheide,Volksabstimmung,2,Verwaltung,
+Bussgeld|Bussgelds|Bussgelder|Bussgeldern,Busse,1,Recht,
+Verwarnungsgeld|Verwarnungsgelder,Ordnungsbusse,1,Recht,
+Ordnungswidrigkeit|Ordnungswidrigkeiten,Übertretung,1,Recht,
+Führungszeugnis|Führungszeugnisses|Führungszeugnisse,Strafregisterauszug,1,Recht,
+Schufa,Betreibungsregisterauszug,2,Recht,deutsche Auskunftei; Gegenstück je nach Zweck
+Gerichtsvollzieher|Gerichtsvollziehers|Gerichtsvollziehern,Betreibungsbeamter,1,Recht,
+Mahnbescheid|Mahnbescheids|Mahnbescheide,Zahlungsbefehl,1,Recht,
+Einspruch|Einspruchs|Einsprüche,Einsprache,2,Recht,
+Insolvenz|Insolvenzen,Konkurs,2,Recht,
+Insolvenzverfahren,Konkursverfahren,2,Recht,
+Privatinsolvenz,Privatkonkurs,2,Recht,
+Insolvenzverwalter,Konkursverwalter,2,Recht,
+Erbschein|Erbscheins|Erbscheine,Erbbescheinigung,1,Recht,
+Erdgeschoss|Erdgeschosses|Erdgeschosse,Parterre,2,Wohnen,
+Dachboden|Dachbodens|Dachböden,Estrich,2,Wohnen,
+Hausflur|Hausflure,Hausgang,2,Wohnen,
+Abstellkammer|Abstellkammern,Reduit,2,Wohnen,
+Kaltmiete,Nettomietzins,1,Wohnen,
+Warmmiete,Bruttomietzins,1,Wohnen,
+Kaution|Kautionen,Mietzinsdepot,2,Wohnen,nur bei Miete; Kaution im Strafverfahren bleibt korrekt
+Hausverwaltung|Hausverwaltungen,Liegenschaftsverwaltung,2,Wohnen,
+Heizkörper|Heizkörpers|Heizkörpern,Radiator,2,Wohnen,
+Jalousie|Jalousien,Lamellenstore,2,Wohnen,
+Markise|Markisen,Sonnenstore,2,Wohnen,
+Gardine|Gardinen,Vorhang,2,Wohnen,
+Couchtisch|Couchtische|Couchtischs,Salontisch,2,Wohnen,
+Bettdecke|Bettdecken,Duvet,2,Wohnen,
+Bettlaken|Laken,Leintuch,2,Wohnen,
+Wäschetrockner|Wäschetrocknern,Tumbler,2,Wohnen,
+bügeln|bügle|bügelst|bügelt|bügelte|bügelten|gebügelt,glätten,2,Wohnen,«an Bügeln» als Mehrzahl von Bügel bleibt korrekt
+fegen|fegst|fegt|fegte|fegten|gefegt,wischen,2,Wohnen,
+Spülmaschine|Spülmaschinen,Abwaschmaschine,2,Wohnen,auch Geschirrspüler
+Fahrstuhl|Fahrstuhls|Fahrstühle,Lift,2,Wohnen,
+Müll|Mülls,Abfall,2,Wohnen,amtlich auch Kehricht
+Mülleimer|Mülleimern,Abfallkübel,2,Wohnen,
+Müllabfuhr,Kehrichtabfuhr,2,Wohnen,
+Mülltrennung,Abfalltrennung,2,Wohnen,
+Sperrmüll,Sperrgut,2,Wohnen,
+Eimer|Eimern,Kübel,2,Wohnen,
+Teppichboden|Teppichböden,Spannteppich,2,Wohnen,
+Dachrinne|Dachrinnen,Kännel,2,Wohnen,
+Hausschuh|Hausschuhe|Hausschuhen,Finken,2,Alltag,
+Tüte|Tüten,Sack,2,Handel,auch Säckli je nach Ton
+Plastiktüte|Plastiktüten,Plastiksack,2,Handel,
+Einkaufstüte|Einkaufstüten,Tragtasche,2,Handel,
+Sonderangebot|Sonderangebots|Sonderangebote|Sonderangeboten,Aktion,2,Handel,
+Kaufhaus|Kaufhauses|Kaufhäuser,Warenhaus,2,Handel,
+Einzelhandel|Einzelhandels,Detailhandel,2,Handel,
+Einzelhändler|Einzelhändlers|Einzelhändlern,Detaillist,2,Handel,
+Umsatzsteuer,Mehrwertsteuer,2,Handel,Steuer heisst in der Schweiz Mehrwertsteuer (MWST); im Kontenrahmen KMU bleibt Konto 2200 «Umsatzsteuer» korrekt
+Etikett|Etiketts|Etikettes,Etikette,2,Handel,in der Schweiz «die Etikette»
+Girokonto|Girokontos|Girokonten,Privatkonto,1,Handel,
+Überweisungsträger,Einzahlungsschein,1,Handel,heute QR-Rechnung
+Bankleitzahl|Bankleitzahlen|BLZ,Clearing-Nummer,1,Handel,heute IID
+IHK,Handelskammer,2,Handel,
+Geldbörse|Geldbörsen|Geldbeutel|Geldbeuteln|Portmonee|Portmonees,Portemonnaie,2,Alltag,
+Geldautomat|Geldautomaten,Bancomat,2,Alltag,
+Postbote|Postboten,Pöstler,2,Alltag,Briefträger ist auch in der Schweiz korrekt
+Telefonzelle|Telefonzellen,Telefonkabine,2,Alltag,
+Anrufbeantworter,Telefonbeantworter,2,Alltag,
+Sonnabend|Sonnabends,Samstag,1,Alltag,
+gucken|guck|gucke|guckst|guckt|guckte|guckten|geguckt|kucken|kuck|kucke|kuckst|kuckt|kuckte|kuckten|gekuckt,schauen,1,Alltag,
+Moin,Guten Tag,1,Alltag,locker: Grüezi oder Hallo
+Mütze|Mützen,Kappe,2,Alltag,
+Sakko|Sakkos,Veston,2,Alltag,auch Jackett
+Kumpel|Kumpels,Kollege,2,Alltag,Kumpel im Bergbau bleibt korrekt
+Fasching|Faschings|Karneval|Karnevals,Fasnacht,2,Alltag,Karneval in Köln oder Rio bleibt korrekt
+Fahrzeugschein|Fahrzeugscheins|Fahrzeugscheine|Fahrzeugscheinen,Fahrzeugausweis,1,Verkehr,
+Zulassungsstelle|Zulassungsstellen,Strassenverkehrsamt,1,Verkehr,
+Kassenwart|Kassenwarts|Kassenwarte|Kassenwartin,Kassier,1,Alltag,im Verein
+Schriftführer|Schriftführerin,Aktuar,2,Alltag,im Verein
+Himmelfahrt,Auffahrt,2,Alltag,Feiertag
+Tomatenmark,Tomatenpüree,2,Küche,
+Bewerbungsmappe|Bewerbungsmappen,Bewerbungsdossier,2,Arbeit,
+Pfandflasche|Pfandflaschen|Flaschenpfand,Depot,2,Handel,Flasche mit Depot
