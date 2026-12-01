@@ -1,0 +1,21 @@
+{
+  "name": "swiss-copy-core",
+  "version": "0.1.0",
+  "description": "Schweizer Hochdeutsch schreiben und prüfen: ss, Schweizer Wortwahl, Formate, Tonalität, Korrespondenz",
+  "author": {
+    "name": "Danijel Sljivo"
+  },
+  "license": "MIT",
+  "keywords": [
+    "schweiz",
+    "switzerland",
+    "de-ch",
+    "schweizerhochdeutsch",
+    "swiss-standard-german",
+    "copywriting",
+    "lint",
+    "korrespondenz"
+  ],
+  "homepage": "https://github.com/DanijelSljivo/swiss-ai-toolkit",
+  "repository": "https://github.com/DanijelSljivo/swiss-ai-toolkit"
+}
