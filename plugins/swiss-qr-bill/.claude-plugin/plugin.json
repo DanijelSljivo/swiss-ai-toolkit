@@ -1,0 +1,21 @@
+{
+  "name": "swiss-qr-bill",
+  "version": "0.1.0",
+  "description": "Schweizer QR-Rechnungen erstellen, prüfen und lesen: QR-IBAN, QR-Referenz, Creditor-Referenz und Swiss-QR-Code-Datensatz nach SIX IG QR-bill 2.4",
+  "author": {
+    "name": "Danijel Sljivo"
+  },
+  "license": "MIT",
+  "keywords": [
+    "schweiz",
+    "switzerland",
+    "qr-rechnung",
+    "qr-bill",
+    "qr-iban",
+    "einzahlungsschein",
+    "iso-11649",
+    "swiss-payments"
+  ],
+  "homepage": "https://github.com/DanijelSljivo/swiss-ai-toolkit",
+  "repository": "https://github.com/DanijelSljivo/swiss-ai-toolkit"
+}
