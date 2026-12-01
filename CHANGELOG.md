@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.0 – 2026-12-01
+
+- Neues Plugin Swiss QR-Bill 0.1.0: Schweizer QR-Rechnungen nach SIX IG QR-bill 2.4 erstellen, prüfen und lesen (Skill, Script `qr_bill.py`, Packaging für claude.ai). Zahlteil als SVG optional mit `qrbill`.
+- Swiss Copy Core bleibt bei 0.1.0.
+
+Präzisierungen gegenüber der Spec von Swiss QR-Bill:
+
+- Referenzen in Druckform (mit Leerzeichen) werden beim Einlesen der JSON zusammengezogen.
+- `sprache` ausserhalb von de, fr, it, en ist ein Fehler.
+- Länderpräfix der PLZ wird nur für CH, LI, FL, D, DE, A, AT, F, FR, I, IT gemeldet (lettische PLZ wie LV-1050 bleiben gültig).
+- `erstellen` verlangt eine Eingabe mit Endung `.json`; `referenz` mit unbrauchbarer Eingabe ergibt Exit 2.
+- `lesen` prüft die Zeichen des Datensatzes unverändert (ohne NFC-Normalisierung) und schliesst mit «Gültig.» bzw. «Gültig, mit Hinweisen.» ab (nicht mit `--json`).
+- `referenz` prüft Eingaben, die schon eine vollständige Referenz sind (QRR: 27 Ziffern, SCOR: `RF` plus Prüfziffern), statt sie zu erzeugen: «gültig» (Exit 0) oder «Prüfziffer falsch» (Exit 2).
+- Eine Basis, die schon eine gültige Creditor-Referenz ist, bleibt unverändert; eine ungültige RF-Referenz (oder eine Basis mit `RF` und zwei Ziffern am Anfang) ist ein Fehler.
+- Prüfziffern von IBAN und SCOR müssen 02–98 sein; die IBAN braucht den Aufbau CH oder LI, 2 Prüfziffern, 5 Ziffern Bankenclearing und 12 Zeichen für das Konto.
+- Ohne `qrbill` bricht `erstellen` mit Exit 3 ab, wenn ein altes `.svg` neben der JSON liegt (mit `--ueberschreiben` wird es gelöscht). Lehnt `qrbill` die Daten mit irgendeiner Ausnahme ab, gilt Exit 2 ohne geschriebene Datei.
+
 ## 0.1.0 – 2026-12-01
 
 - Erste Version von Swiss Copy Core: Skill, Lexikon v1, Lint-Script, Claude-Code-Hook, Packaging für claude.ai.

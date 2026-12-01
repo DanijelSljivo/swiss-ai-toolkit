@@ -30,6 +30,7 @@ Das Lexikon (`plugins/swiss-copy-core/skills/swiss-copy-core/references/lexikon.
 ```bash
 python3 plugins/swiss-copy-core/skills/swiss-copy-core/scripts/de_ch_lint.py --check-lexikon
 python3 -m unittest discover -s plugins/swiss-copy-core/tests -v
+python3 -m unittest discover -s plugins/swiss-qr-bill/tests
 ```
 
 Beide Befehle müssen ohne Fehler durchlaufen. Neue Markdown-Dateien prüfen Sie mit `de_ch_lint.py --hints DATEI`; Zeilen mit absichtlich falschen Beispielen tragen `<!-- de-ch-ignore -->`.

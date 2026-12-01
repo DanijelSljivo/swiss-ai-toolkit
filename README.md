@@ -1,12 +1,13 @@
 # Swiss AI Toolkit
 
-[![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-blue.svg)](LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](plugins/swiss-copy-core/skills/swiss-copy-core/scripts/de_ch_lint.py) [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-orange.svg)](https://code.claude.com/docs/en/plugins)
+[![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-blue.svg)](LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](plugins) [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-orange.svg)](https://code.claude.com/docs/en/plugins)
 
-Claude-Plugins für Schweizer Texte. Eine Sammlung, ein Marketplace. *English version below.*
+Claude-Plugins für Schweizer Texte und Abläufe. Eine Sammlung, ein Marketplace. *English version below.*
 
 Plugins:
 
 - **swiss-copy-core**: Schweizer Hochdeutsch schreiben und prüfen.
+- **swiss-qr-bill**: Schweizer QR-Rechnungen erstellen, prüfen und lesen.
 
 ## Swiss Copy Core
 
@@ -82,11 +83,46 @@ Lexikon-Beiträge und Fehlermeldungen willkommen, siehe [CONTRIBUTING.md](CONTRI
 
 MIT, Danijel Sljivo. Keine Rechtsberatung: Die Korrespondenz-Bausteine enthalten keine Rechtsinhalte.
 
+## Swiss QR-Bill
+
+Skill und Script für Schweizer QR-Rechnungen nach den SIX Implementation Guidelines QR-bill 2.4.
+
+- **Erstellen**: Rechnungs-JSON mit Gläubiger, Betrag, Schuldner und Referenz; das Script schreibt den Swiss-QR-Code-Datensatz (`.txt`) und, falls `qrbill` installiert ist, den Zahlteil mit Empfangsschein (`.svg`).
+- **Prüfen**: IBAN und QR-IBAN, QR-Referenz (QRR) und Creditor-Referenz (SCOR) samt Prüfziffern, strukturierte Adressen, Betrag, Währung, Zeichensatz, Längen.
+- **Lesen**: QR-Text einer Rechnung zerlegen und prüfen, auch als JSON.
+- **Referenz**: QRR und SCOR aus Rechnungsnummern erzeugen oder fertige Referenzen prüfen, mit Druckform.
+
+### Installation
+
+```
+/plugin marketplace add DanijelSljivo/swiss-ai-toolkit
+/plugin install swiss-qr-bill@swiss-ai-toolkit
+```
+
+In claude.ai: `swiss-qr-bill.zip` aus dem neusten [Release](https://github.com/DanijelSljivo/swiss-ai-toolkit/releases/latest) als Skill hochladen. Selbst bauen: `bash plugins/swiss-qr-bill/scripts/package.sh`.
+
+### Was ausgeführt wird
+
+Claude startet `qr_bill.py` lokal mit `python3` (3.9 oder neuer), nur beim Erstellen, Prüfen oder Lesen einer QR-Rechnung; es gibt keinen Hook. Das Script nutzt nur die Standardbibliothek, ruft kein Netzwerk auf und schreibt nur bei `erstellen` die Dateien `.txt` und `.svg` neben die Rechnungs-JSON; mit `--ueberschreiben` entfernt es dabei auch ein veraltetes `.svg`. `referenz` erzeugt oder prüft QR- und Creditor-Referenzen und schreibt nichts. Das SVG zeichnet die Bibliothek `qrbill` (MIT, Python 3.10 oder neuer), falls installiert. Nur auf ausdrücklichen Wunsch des Users kann Claude `pip install qrbill` ausführen; das lädt Pakete von PyPI. Das Script selbst greift nie auf das Netzwerk zu.
+
+```bash
+python3 plugins/swiss-qr-bill/skills/swiss-qr-bill/scripts/qr_bill.py pruefen rechnung.json
+```
+
+| Exit | Bedeutung |
+|---|---|
+| 0 | gültig |
+| 1 | nur Hinweise (z.B. Betrag offen) |
+| 2 | Fehler; `erstellen` schreibt dann nichts |
+| 3 | Aufruf-, JSON- oder Dateifehler |
+
+Keine Finanz-, Steuer- oder Rechtsberatung. Kein Abgleich mit dem SIX-Bankenstamm.
+
 ---
 
 ## English
 
-Claude plugins for Swiss writing. One collection, one marketplace. Currently one plugin: **swiss-copy-core**.
+Claude plugins for Swiss writing and workflows. One collection, one marketplace. Plugins: **swiss-copy-core** (Swiss Standard German) and **swiss-qr-bill** (Swiss QR-bills).
 
 ### Swiss Copy Core
 
@@ -135,6 +171,12 @@ Exit codes: 0 clean, 1 hints only (only with `--hints`), 2 errors, 3 usage or le
 - HTML entities such as `&szlig;` are not decoded. <!-- de-ch-ignore -->
 - Surnames and company names equal to a lexicon form (Schaffner, Tischler) and German institutions in a German context need `<!-- de-ch-ignore -->` in Markdown and HTML. <!-- de-ch-ignore -->
 - Not meant for texts for Germany or Austria; opt out with `.de-ch-ignore`.
+
+### Swiss QR-Bill
+
+Creates, checks and reads Swiss QR-bills following the SIX Implementation Guidelines QR-bill 2.4: IBAN and QR-IBAN, QR reference (QRR) and creditor reference (SCOR) with check digits, structured addresses, amount, currency, character set and length limits. Writes the Swiss QR Code payload (`.txt`) and, if the `qrbill` library is installed, the payment part as SVG.
+
+Add the marketplace with `/plugin marketplace add DanijelSljivo/swiss-ai-toolkit`, then install with `/plugin install swiss-qr-bill@swiss-ai-toolkit`, or upload `swiss-qr-bill.zip` from the latest release in claude.ai. The script runs locally with `python3` (3.9 or newer, standard library only) only when Claude creates, checks or reads a QR-bill. No hook; the script itself never accesses the network and only writes the requested `.txt` and `.svg` files next to the invoice JSON (`--ueberschreiben` also removes a stale `.svg`). The `referenz` command generates or checks QR and creditor references and writes nothing. Only if the user explicitly asks can Claude run `pip install qrbill`, which downloads packages from PyPI. Exit codes: 0 valid, 1 hints only, 2 errors, 3 usage, JSON or file error. Not financial or tax advice.
 
 ### Contributing, licence
 
