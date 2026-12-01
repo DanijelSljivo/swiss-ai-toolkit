@@ -37,7 +37,7 @@ Ab Claude Code 2.1.275 geht es in einem Schritt: `/plugin install swiss-copy-cor
 
 ### Installation claude.ai
 
-`swiss-copy-core.zip` aus dem neusten [Release](https://github.com/DanijelSljivo/swiss-ai-toolkit/releases/latest) herunterladen und in claude.ai unter Einstellungen → Fähigkeiten (Skills) hochladen. Das Script läuft dort nur, wenn die Code-Ausführung aktiv ist. Selbst bauen: `plugins/swiss-copy-core/scripts/package.sh` erzeugt `plugins/swiss-copy-core/dist/swiss-copy-core.zip`.
+`swiss-copy-core.zip` aus dem neusten [Release](https://github.com/DanijelSljivo/swiss-ai-toolkit/releases/latest) herunterladen und in claude.ai unter Einstellungen → Fähigkeiten (Skills) hochladen. Das Script läuft dort nur, wenn die Code-Ausführung aktiv ist. Selbst bauen: `bash plugins/swiss-copy-core/scripts/package.sh` erzeugt `plugins/swiss-copy-core/dist/swiss-copy-core.zip`.
 
 ### Was ausgeführt wird
 
@@ -109,7 +109,7 @@ From Claude Code 2.1.275 in one step: `/plugin install swiss-copy-core --marketp
 
 ### Install in claude.ai
 
-Download `swiss-copy-core.zip` from the latest [release](https://github.com/DanijelSljivo/swiss-ai-toolkit/releases/latest) and upload it in the claude.ai skill settings. The script only runs there when code execution is enabled. To build it yourself, run `plugins/swiss-copy-core/scripts/package.sh`.
+Download `swiss-copy-core.zip` from the latest [release](https://github.com/DanijelSljivo/swiss-ai-toolkit/releases/latest) and upload it in the claude.ai skill settings. The script only runs there when code execution is enabled. To build it yourself, run `bash plugins/swiss-copy-core/scripts/package.sh`.
 
 ### What runs
 
