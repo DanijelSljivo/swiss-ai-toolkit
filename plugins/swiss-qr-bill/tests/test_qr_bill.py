@@ -946,7 +946,9 @@ class ScriptTests(unittest.TestCase):
     def test_referenz(self):
         ergebnis = self.starte("referenz", "scor", "539007547034")
         self.assertEqual(ergebnis.returncode, 0)
-        self.assertEqual(ergebnis.stdout.decode("utf-8"), "RF18539007547034  RF18 5390 0754 7034\n")
+        # Windows schreibt im Textmodus \r\n; verglichen wird der Inhalt, nicht das Zeilenende der Plattform.
+        ausgabe = ergebnis.stdout.decode("utf-8").replace("\r\n", "\n")
+        self.assertEqual(ausgabe, "RF18539007547034  RF18 5390 0754 7034\n")
 
     def test_stdin_crlf_und_cr(self):
         crlf = IG_BEISPIEL_1.replace("\n", "\r\n").encode("utf-8")
