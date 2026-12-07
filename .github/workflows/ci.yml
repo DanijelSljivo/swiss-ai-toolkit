@@ -1,0 +1,106 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pruefungen:
+    name: Versionen, Lexikon, Doku
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Manifeste sind gültiges JSON
+        run: |
+          for f in .claude-plugin/marketplace.json plugins/*/.claude-plugin/plugin.json plugins/*/hooks/hooks.json; do
+            python -m json.tool "$f" > /dev/null && echo "ok  $f"
+          done
+      - name: Versionen passen zusammen
+        run: python scripts/check_versions.py
+      - name: Lexikon
+        run: python plugins/swiss-copy-core/skills/swiss-copy-core/scripts/de_ch_lint.py --check-lexikon
+      - name: Doku in Schweizer Hochdeutsch
+        run: python scripts/check_docs.py
+
+  tests:
+    name: Tests (${{ matrix.os }}, Python ${{ matrix.python }})
+    runs-on: ${{ matrix.os }}
+    # Windows ist laut README (noch) nicht unterstützt: Ergebnis sichtbar, aber nicht blockierend.
+    continue-on-error: ${{ matrix.experimental }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.10", "3.11", "3.12", "3.13"]
+        experimental: [false]
+        include:
+          # Ubuntu 26.04 (ubuntu-latest) hat kein Python 3.9 mehr. 3.9 ist das System-Python von macOS
+          # und laut README die Mindestversion, deshalb auf 24.04 weiter testen.
+          - os: ubuntu-24.04
+            python: "3.9"
+            experimental: false
+          - os: macos-latest
+            python: "3.13"
+            experimental: false
+          - os: windows-latest
+            python: "3.13"
+            experimental: true
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Swiss Copy Core
+        run: python -m unittest discover -s plugins/swiss-copy-core/tests -v
+      - name: Swiss QR-Bill
+        run: python -m unittest discover -s plugins/swiss-qr-bill/tests -v
+
+  qrbill-svg:
+    name: QR-Bill mit qrbill (SVG)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: qrbill installieren
+        run: python -m pip install --disable-pip-version-check qrbill
+      - name: Tests inkl. SVG
+        run: python -m unittest discover -s plugins/swiss-qr-bill/tests -v
+
+  pakete:
+    name: Pakete für claude.ai bauen
+    needs: [pruefungen, tests]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Zips bauen
+        run: |
+          bash plugins/swiss-copy-core/scripts/package.sh
+          bash plugins/swiss-qr-bill/scripts/package.sh
+      - name: Inhalt anzeigen
+        run: |
+          for z in plugins/*/dist/*.zip; do echo "== $z"; unzip -l "$z"; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: skill-zips
+          path: plugins/*/dist/*.zip
+          if-no-files-found: error
+          retention-days: 14

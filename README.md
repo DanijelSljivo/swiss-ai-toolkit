@@ -1,6 +1,6 @@
 # Swiss AI Toolkit
 
-[![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-blue.svg)](LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](plugins) [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-orange.svg)](https://code.claude.com/docs/en/plugins)
+[![CI](https://github.com/DanijelSljivo/swiss-ai-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/DanijelSljivo/swiss-ai-toolkit/actions/workflows/ci.yml) [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-blue.svg)](LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](plugins) [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-orange.svg)](https://code.claude.com/docs/en/plugins)
 
 Claude-Plugins für Schweizer Texte und Abläufe. Eine Sammlung, ein Marketplace. *English version below.*
 

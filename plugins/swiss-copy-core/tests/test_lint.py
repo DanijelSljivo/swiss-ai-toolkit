@@ -33,9 +33,9 @@ class TempDirTestCase(unittest.TestCase):
     def setUp(self):
         self._tmp = tempfile.TemporaryDirectory()
         self.tmp = Path(self._tmp.name)
-
-    def tearDown(self):
-        self._tmp.cleanup()
+        # Als Cleanup statt tearDown: Cleanups laufen in umgekehrter Reihenfolge, ein im Test
+        # registriertes os.chdir zurück läuft also vor dem Löschen (Windows sperrt das aktuelle Verzeichnis).
+        self.addCleanup(self._tmp.cleanup)
 
     def schreibe(self, name, inhalt):
         pfad = self.tmp / name
