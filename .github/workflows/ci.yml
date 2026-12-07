@@ -29,8 +29,13 @@ jobs:
           done
       - name: Versionen passen zusammen
         run: python scripts/check_versions.py
-      - name: Lexikon
-        run: python plugins/swiss-copy-core/skills/swiss-copy-core/scripts/de_ch_lint.py --check-lexikon
+      - name: Lexika
+        run: |
+          python plugins/swiss-copy-core/skills/swiss-copy-core/scripts/de_ch_lint.py --check-lexikon
+          python plugins/swiss-copy-fr/skills/swiss-copy-fr/scripts/ch_lint.py --check-lexikon
+          python plugins/swiss-copy-it/skills/swiss-copy-it/scripts/ch_lint.py --check-lexikon
+      - name: ch_lint.py in FR und IT identisch
+        run: cmp plugins/swiss-copy-fr/skills/swiss-copy-fr/scripts/ch_lint.py plugins/swiss-copy-it/skills/swiss-copy-it/scripts/ch_lint.py
       - name: Doku in Schweizer Hochdeutsch
         run: python scripts/check_docs.py
 
@@ -64,10 +69,15 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
-      - name: Swiss Copy Core
-        run: python -m unittest discover -s plugins/swiss-copy-core/tests -v
-      - name: Swiss QR-Bill
-        run: python -m unittest discover -s plugins/swiss-qr-bill/tests -v
+      - name: Tests aller Plugins
+        shell: bash
+        run: |
+          set -e
+          for t in plugins/*/tests; do
+            echo "::group::$t"
+            python -m unittest discover -s "$t" -v
+            echo "::endgroup::"
+          done
 
   qrbill-svg:
     name: QR-Bill mit qrbill (SVG)
@@ -93,8 +103,7 @@ jobs:
           python-version: "3.13"
       - name: Zips bauen
         run: |
-          bash plugins/swiss-copy-core/scripts/package.sh
-          bash plugins/swiss-qr-bill/scripts/package.sh
+          for p in plugins/*/scripts/package.sh; do bash "$p"; done
       - name: Inhalt anzeigen
         run: |
           for z in plugins/*/dist/*.zip; do echo "== $z"; unzip -l "$z"; done

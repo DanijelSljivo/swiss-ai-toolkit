@@ -1,0 +1,21 @@
+{
+  "name": "swiss-copy-it",
+  "version": "0.1.0",
+  "description": "Tessiner Italienisch schreiben und prüfen: Schweizer Begriffe (licenza di condurre, Sagl, AVS), Formate, Korrespondenz",
+  "author": {
+    "name": "Danijel Sljivo"
+  },
+  "license": "MIT",
+  "keywords": [
+    "schweiz",
+    "switzerland",
+    "it-ch",
+    "ticino",
+    "italiano-svizzero",
+    "copywriting",
+    "lint",
+    "korrespondenz"
+  ],
+  "homepage": "https://github.com/DanijelSljivo/swiss-ai-toolkit",
+  "repository": "https://github.com/DanijelSljivo/swiss-ai-toolkit"
+}

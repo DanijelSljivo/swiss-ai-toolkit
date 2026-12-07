@@ -1,0 +1,33 @@
+formen,ch,stufe,kontext,hinweis
+patente di guida|patenti di guida,licenza di condurre,1,Verkehr,
+libretto di circolazione|carta di circolazione,licenza di circolazione,1,Verkehr,Fahrzeugausweis
+bollino autostradale,vignetta autostradale,1,Verkehr,
+permesso di soggiorno|permessi di soggiorno,permesso di dimora (B) / permesso di domicilio (C),1,Migration,
+codice fiscale,numero AVS (Personen) / numero IDI (Unternehmen),1,Behörde,
+partita IVA|partite IVA,numero IVA (CHE-… IVA),1,Firma,
+S.r.l.|Srl,Sagl,1,Firma,società a garanzia limitata
+S.p.A.|SpA,SA,1,Firma,società anonima
+INPS,AVS / cassa di compensazione,1,Sozialversicherung,
+trattamento di fine rapporto|TFR,previdenza professionale (LPP),1,Vorsorge,keine direkte Entsprechung
+tessera sanitaria,tessera d'assicurato,1,Gesundheit,
+Servizio sanitario nazionale|SSN,assicurazione malattie (LAMal) / cassa malati,1,Gesundheit,
+codice di avviamento postale,numero postale d'avviamento (NPA),1,Post,
+cassa integrazione,indennità per lavoro ridotto (ILR),1,Arbeit,
+provincia|province,cantone / distretto,2,Behörde,nur im Sinne der Verwaltungseinheit
+busta paga|buste paga,conteggio salariale,2,Arbeit,
+canone d'affitto|canone di locazione,pigione,2,Wohnen,Begriff des OR
+deposito cauzionale,garanzia locativa,2,Wohnen,
+parcheggio multipiano,autosilo,2,Verkehr,
+parcheggio|parcheggi,posteggio,2,Verkehr,im Tessin üblich; parcheggio wird verstanden
+offerta speciale|offerte speciali,azione,2,Handel,Schweizer Detailhandel
+sconto|sconti,ribasso / sconto,2,Handel,beides üblich; Schweizer Rechnungen oft «ribasso»
+prenotare|prenotazione|prenotazioni,riservare / riservazione,2,Reisen,beides verstanden
+classificatore|classificatori,classatore,2,Büro,
+laurea triennale,bachelor,2,Hochschule,
+laurea magistrale,master,2,Hochschule,
+euro,franchi (CHF),2,Währung,"nur ersetzen, wenn Franken gemeint sind"
+tippare,digitare,2,Umgangssprache,"Helvetismus, im formellen Text vermeiden"
+tipex,correttore,2,Umgangssprache,Marke
+natel,cellulare,2,Umgangssprache,in Werbung und Alltag gängig
+mappetta|mappette,cartellina,2,Umgangssprache,
+trottinette,monopattino,2,Umgangssprache,

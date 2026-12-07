@@ -1,0 +1,21 @@
+{
+  "name": "swiss-ids",
+  "version": "0.1.0",
+  "description": "Schweizer Nummern prüfen: UID/MWST-Nummer, AHV-Nummer, IBAN und QR-IBAN, Postleitzahl und Kantone, mit Prüfziffern und Normalform",
+  "author": {
+    "name": "Danijel Sljivo"
+  },
+  "license": "MIT",
+  "keywords": [
+    "schweiz",
+    "switzerland",
+    "uid",
+    "mwst",
+    "ahv",
+    "iban",
+    "validation",
+    "kantone"
+  ],
+  "homepage": "https://github.com/DanijelSljivo/swiss-ai-toolkit",
+  "repository": "https://github.com/DanijelSljivo/swiss-ai-toolkit"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "swiss-copy-fr",
+  "version": "0.1.0",
+  "description": "Westschweizer Französisch schreiben und prüfen: septante und nonante, Schweizer Begriffe, Formate, Korrespondenz",
+  "author": {
+    "name": "Danijel Sljivo"
+  },
+  "license": "MIT",
+  "keywords": [
+    "schweiz",
+    "switzerland",
+    "fr-ch",
+    "romandie",
+    "suisse-romande",
+    "copywriting",
+    "lint",
+    "korrespondenz"
+  ],
+  "homepage": "https://github.com/DanijelSljivo/swiss-ai-toolkit",
+  "repository": "https://github.com/DanijelSljivo/swiss-ai-toolkit"
+}

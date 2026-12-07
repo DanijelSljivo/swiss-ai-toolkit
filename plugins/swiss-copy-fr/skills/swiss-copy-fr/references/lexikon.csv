@@ -1,0 +1,61 @@
+formen,ch,stufe,kontext,hinweis
+soixante-dix,septante,1,Zahl,70; in der ganzen Romandie
+soixante et onze|soixante-onze,septante et un,1,Zahl,71
+soixante-douze,septante-deux,1,Zahl,72
+soixante-treize,septante-trois,1,Zahl,73
+soixante-quatorze,septante-quatre,1,Zahl,74
+soixante-quinze,septante-cinq,1,Zahl,75
+soixante-seize,septante-six,1,Zahl,76
+soixante-dix-sept,septante-sept,1,Zahl,77
+soixante-dix-huit,septante-huit,1,Zahl,78
+soixante-dix-neuf,septante-neuf,1,Zahl,79
+quatre-vingt-dix,nonante,1,Zahl,90; in der ganzen Romandie
+quatre-vingt-onze,nonante et un,1,Zahl,91
+quatre-vingt-douze,nonante-deux,1,Zahl,92
+quatre-vingt-treize,nonante-trois,1,Zahl,93
+quatre-vingt-quatorze,nonante-quatre,1,Zahl,94
+quatre-vingt-quinze,nonante-cinq,1,Zahl,95
+quatre-vingt-seize,nonante-six,1,Zahl,96
+quatre-vingt-dix-sept,nonante-sept,1,Zahl,97
+quatre-vingt-dix-huit,nonante-huit,1,Zahl,98
+quatre-vingt-dix-neuf,nonante-neuf,1,Zahl,99
+quatre-vingts,huitante,2,Zahl,"80; huitante in VD, VS und FR üblich, in GE, NE, JU und im Berner Jura bleibt quatre-vingts"
+quatre-vingt-un,huitante et un,2,Zahl,81; regional wie huitante
+quatre-vingt-deux,huitante-deux,2,Zahl,82; regional wie huitante
+quatre-vingt-trois,huitante-trois,2,Zahl,83; regional wie huitante
+quatre-vingt-quatre,huitante-quatre,2,Zahl,84; regional wie huitante
+quatre-vingt-cinq,huitante-cinq,2,Zahl,85; regional wie huitante
+quatre-vingt-six,huitante-six,2,Zahl,86; regional wie huitante
+quatre-vingt-sept,huitante-sept,2,Zahl,87; regional wie huitante
+quatre-vingt-huit,huitante-huit,2,Zahl,88; regional wie huitante
+quatre-vingt-neuf,huitante-neuf,2,Zahl,89; regional wie huitante
+carte grise,permis de circulation,1,Verkehr,Fahrzeugausweis
+carte vitale,carte d'assuré,1,Gesundheit,Versichertenkarte der Krankenkasse
+mutuelle|mutuelles,caisse-maladie / assurance complémentaire,1,Gesundheit,
+Sécurité sociale,"assurances sociales (AVS, AI, APG …)",1,Sozialversicherung,
+numéro de sécurité sociale,numéro AVS,1,Sozialversicherung,
+Pôle emploi|France Travail,office régional de placement (ORP),1,Arbeit,
+chômage partiel,réduction de l'horaire de travail (RHT),1,Arbeit,
+SMIC,salaire minimum (cantonal),1,Arbeit,"nur GE, NE, JU, TI, BS kennen einen kantonalen Mindestlohn"
+auto-entrepreneur|auto-entrepreneurs|micro-entrepreneur|micro-entrepreneurs,indépendant / entreprise individuelle,1,Firma,
+SIRET|SIREN,numéro IDE (CHE-…),1,Firma,Unternehmens-Identifikationsnummer
+extrait Kbis|Kbis,extrait du registre du commerce,1,Firma,
+TVA intracommunautaire,numéro TVA (CHE-… TVA),1,Firma,
+RIB,coordonnées bancaires / IBAN,1,Bank,relevé d'identité bancaire gibt es in der Schweiz nicht
+école maternelle,école enfantine (1re–2e HarmoS),1,Schule,
+taxe d'habitation,impôt communal,1,Steuern,keine Entsprechung; Gemeindesteuer wird mit der Einkommenssteuer erhoben
+SARL,Sàrl,2,Firma,Schweizer Schreibweise der GmbH: Sàrl
+code postal|codes postaux,NPA (numéro postal d'acheminement),2,Post,"code postal wird verstanden, amtlich ist NPA"
+mairie|mairies,administration communale / maison de commune,2,Behörde,«mairie» nur in GE und im Jura gebräuchlich
+maire|maires,"syndic (VD, FR) / président de commune (VS, NE) / maire (GE, JU, Berner Jura)",2,Behörde,je nach Kanton
+conseil municipal,conseil communal / conseil général,2,Behörde,je nach Kanton
+baccalauréat,maturité (gymnasiale),2,Schule,«baccalauréat universitaire» für den Bachelor ist korrekt
+lycée|lycées,"gymnase (VD, NE, BE) / collège (GE, FR) / lycée-collège (VS)",2,Schule,je nach Kanton
+agent immobilier|agence immobilière,régie / gérance immobilière,2,Wohnen,
+dépôt de garantie,garantie de loyer,2,Wohnen,
+bulletin de salaire|bulletins de salaire|fiche de paie|fiches de paie,fiche de salaire / décompte de salaire,2,Arbeit,
+retraite complémentaire,2e pilier (LPP),2,Vorsorge,
+euro|euros,franc(s) (CHF),2,Währung,"nur ersetzen, wenn Franken gemeint sind"
+petit-déjeuner,déjeuner (traditionell) / petit-déjeuner,2,Mahlzeit,"déjeuner = Morgen, dîner = Mittag, souper = Abend; bei Missverständnisgefahr «repas de midi»"
+serpillière|serpillières,panosse,2,Alltag,nur im lockeren Ton
+Veuillez agréer|Je vous prie d'agréer,(Nous vous prions d'agréer …) oder kürzer «Avec nos meilleures salutations»,2,Korrespondenz,Schweizer Geschäftsbriefe schliessen meist kürzer

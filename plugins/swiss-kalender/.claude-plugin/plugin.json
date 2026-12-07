@@ -1,0 +1,21 @@
+{
+  "name": "swiss-kalender",
+  "version": "0.1.0",
+  "description": "Schweizer Feiertage pro Kanton, Werktage und Fristen berechnen: Ostern, kantonale Feiertage nach BJ-Verzeichnis, Fristende nach Wochenende und Feiertag, Gerichtsferien",
+  "author": {
+    "name": "Danijel Sljivo"
+  },
+  "license": "MIT",
+  "keywords": [
+    "schweiz",
+    "switzerland",
+    "feiertage",
+    "kantone",
+    "werktage",
+    "fristen",
+    "calendar",
+    "holidays"
+  ],
+  "homepage": "https://github.com/DanijelSljivo/swiss-ai-toolkit",
+  "repository": "https://github.com/DanijelSljivo/swiss-ai-toolkit"
+}
