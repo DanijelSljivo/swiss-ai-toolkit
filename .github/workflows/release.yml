@@ -1,0 +1,63 @@
+name: Release
+
+# Ein Tag vX.Y.Z erzeugt das GitHub-Release mit den Skill-Zips für claude.ai.
+# Gibt es das Release schon (z.B. von Hand angelegt), werden nur die Zips ersetzt.
+# Manuell (workflow_dispatch) lassen sich die Zips eines bestehenden Tags neu bauen.
+
+on:
+  push:
+    tags: ["v*.*.*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Bestehender Tag ab v0.2.1 (ältere Tags enthalten scripts/check_versions.py noch nicht)"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.event.inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      TAG: ${{ github.event.inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: refs/tags/${{ env.TAG }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Tag, Versionen und CHANGELOG prüfen
+        run: python scripts/check_versions.py --tag "$TAG" --notes "$RUNNER_TEMP/notes.md"
+      - name: Doku prüfen
+        run: python scripts/check_docs.py
+      - name: Tests (Swiss QR-Bill)
+        run: python -m unittest discover -s plugins/swiss-qr-bill/tests
+
+      # package.sh prüft Lexikon und führt die Tests des Plugins aus, bevor es zippt.
+      - name: Zips bauen
+        run: |
+          bash plugins/swiss-copy-core/scripts/package.sh
+          bash plugins/swiss-qr-bill/scripts/package.sh
+
+      - name: Release anlegen oder Zips ersetzen
+        run: |
+          zips=(plugins/*/dist/*.zip)
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            echo "Release $TAG existiert, ersetze Zips."
+            gh release upload "$TAG" "${zips[@]}" --clobber
+          else
+            gh release create "$TAG" "${zips[@]}" \
+              --verify-tag \
+              --title "$TAG" \
+              --notes-file "$RUNNER_TEMP/notes.md"
+          fi

@@ -28,11 +28,22 @@ Das Lexikon (`plugins/swiss-copy-core/skills/swiss-copy-core/references/lexikon.
 ## Vor dem Pull Request
 
 ```bash
+python3 scripts/check_versions.py
+python3 scripts/check_docs.py
 python3 plugins/swiss-copy-core/skills/swiss-copy-core/scripts/de_ch_lint.py --check-lexikon
 python3 -m unittest discover -s plugins/swiss-copy-core/tests -v
 python3 -m unittest discover -s plugins/swiss-qr-bill/tests
 ```
 
-Beide Befehle müssen ohne Fehler durchlaufen. Neue Markdown-Dateien prüfen Sie mit `de_ch_lint.py --hints DATEI`; Zeilen mit absichtlich falschen Beispielen tragen `<!-- de-ch-ignore -->`.
+Alle Befehle müssen ohne Fehler durchlaufen. Die CI prüft dasselbe bei jedem Push und Pull Request (Python 3.9 bis 3.13 unter Linux, dazu macOS; Windows läuft mit, blockiert aber nicht). Neue Markdown-Dateien prüfen Sie mit `de_ch_lint.py --hints DATEI`; Zeilen mit absichtlich falschen Beispielen tragen `<!-- de-ch-ignore -->`.
 
 Texte im Repository: Schweizer Schreibweise, kein Eszett.
+
+## Release
+
+1. Version anheben: `plugins/<plugin>/.claude-plugin/plugin.json`, derselbe Eintrag in `.claude-plugin/marketplace.json` und `metadata.version` im Marketplace.
+2. In `CHANGELOG.md` den Abschnitt «Unveröffentlicht» in `## X.Y.Z – JJJJ-MM-TT` umbenennen (gleiche Version wie `metadata.version`).
+3. `python3 scripts/check_versions.py` muss «Versionen ok» melden.
+4. Mergen, dann Tag setzen und pushen: `git tag vX.Y.Z && git push origin vX.Y.Z`.
+
+Der Workflow «Release» prüft Tag und Versionen, führt die Tests aus, baut beide Zips und legt das GitHub-Release mit dem CHANGELOG-Abschnitt als Text an. Gibt es das Release schon, ersetzt er nur die Zips. Den Titel (z.B. «v0.3.0 – Neues Plugin») können Sie danach auf GitHub anpassen.

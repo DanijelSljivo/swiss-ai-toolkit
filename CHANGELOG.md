@@ -1,5 +1,11 @@
 # Changelog
 
+## Unveröffentlicht
+
+- CI mit GitHub Actions: Tests unter Python 3.9 bis 3.13 (Linux, macOS; Windows nicht blockierend), SVG-Tests mit `qrbill`, Lexikon, Versionen und Doku-Lint; Zips als Build-Artefakt.
+- Release-Workflow: Ein Tag `vX.Y.Z` baut beide Zips und legt das GitHub-Release mit dem CHANGELOG-Abschnitt an.
+- Neue Scripts `scripts/check_versions.py` und `scripts/check_docs.py`; Dependabot für GitHub Actions.
+
 ## 0.2.0 – 2026-12-01
 
 - Neues Plugin Swiss QR-Bill 0.1.0: Schweizer QR-Rechnungen nach SIX IG QR-bill 2.4 erstellen, prüfen und lesen (Skill, Script `qr_bill.py`, Packaging für claude.ai). Zahlteil als SVG optional mit `qrbill`.
