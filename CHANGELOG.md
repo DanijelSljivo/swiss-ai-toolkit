@@ -1,10 +1,20 @@
 # Changelog
 
-## Unveröffentlicht
+## 0.3.0 – 2026-12-07
+
+Vier neue Plugins, je in Version 0.1.0:
+
+- **Swiss IDs**: UID und MWST-Nummer (Mod 11), AHV-Nummer (EAN-13), IBAN und QR-IBAN, Postleitzahl und Kantone prüfen, mit Prüfziffer und Normalform; Script `swiss_ids.py`.
+- **Swiss Kalender**: Feiertage pro Kanton nach dem Verzeichnis des BJ, Ostern und bewegliche Feiertage, Werktage, Fristende nach Art. 142 ZPO und Art. 77 f. OR, optional Gerichtsferien; Script `kalender.py`.
+- **Swiss Copy FR**: Französisch für die Westschweiz (septante, nonante, huitante regional, Schweizer Begriffe, Formate, Grussformeln); Script `ch_lint.py` mit Wortgruppen im Lexikon.
+- **Swiss Copy IT**: Italienisch für das Tessin (licenza di condurre, Sagl, AVS, pigione, Formate, Korrespondenz); dasselbe Script `ch_lint.py`.
+
+Infrastruktur:
 
 - CI mit GitHub Actions: Tests unter Python 3.9 bis 3.13 (Linux, macOS; Windows nicht blockierend), SVG-Tests mit `qrbill`, Lexikon, Versionen und Doku-Lint; Zips als Build-Artefakt.
-- Release-Workflow: Ein Tag `vX.Y.Z` baut beide Zips und legt das GitHub-Release mit dem CHANGELOG-Abschnitt an.
+- Release-Workflow: Ein Tag `vX.Y.Z` baut die Zips aller Plugins und legt das GitHub-Release mit dem CHANGELOG-Abschnitt an.
 - Neue Scripts `scripts/check_versions.py` und `scripts/check_docs.py`; Dependabot für GitHub Actions.
+- CI und Release testen und paketieren alle Plugins unter `plugins/*`; CI prüft, dass `ch_lint.py` in FR und IT identisch ist.
 
 ## 0.2.0 – 2026-12-01
 

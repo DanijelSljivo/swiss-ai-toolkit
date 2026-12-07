@@ -40,14 +40,10 @@ jobs:
         run: python scripts/check_versions.py --tag "$TAG" --notes "$RUNNER_TEMP/notes.md"
       - name: Doku prüfen
         run: python scripts/check_docs.py
-      - name: Tests (Swiss QR-Bill)
-        run: python -m unittest discover -s plugins/swiss-qr-bill/tests
-
-      # package.sh prüft Lexikon und führt die Tests des Plugins aus, bevor es zippt.
+      # package.sh führt die Tests des Plugins aus (Swiss Copy Core prüft auch das Lexikon), bevor es zippt.
       - name: Zips bauen
         run: |
-          bash plugins/swiss-copy-core/scripts/package.sh
-          bash plugins/swiss-qr-bill/scripts/package.sh
+          for p in plugins/*/scripts/package.sh; do bash "$p"; done
 
       - name: Release anlegen oder Zips ersetzen
         run: |

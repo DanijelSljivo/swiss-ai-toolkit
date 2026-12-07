@@ -8,6 +8,19 @@ Plugins:
 
 - **swiss-copy-core**: Schweizer Hochdeutsch schreiben und prüfen.
 - **swiss-qr-bill**: Schweizer QR-Rechnungen erstellen, prüfen und lesen.
+- **swiss-ids**: UID/MWST-Nummer, AHV-Nummer, IBAN, PLZ und Kantone prüfen.
+- **swiss-kalender**: Feiertage pro Kanton, Werktage und Fristen berechnen.
+- **swiss-copy-fr**: Französisch für die Westschweiz schreiben und prüfen.
+- **swiss-copy-it**: Italienisch für das Tessin schreiben und prüfen.
+
+Alle Plugins installieren sich gleich:
+
+```
+/plugin marketplace add DanijelSljivo/swiss-ai-toolkit
+/plugin install swiss-ids@swiss-ai-toolkit
+```
+
+Für claude.ai liegt jedes Plugin als Zip im neusten [Release](https://github.com/DanijelSljivo/swiss-ai-toolkit/releases/latest).
 
 ## Swiss Copy Core
 
@@ -118,11 +131,31 @@ python3 plugins/swiss-qr-bill/skills/swiss-qr-bill/scripts/qr_bill.py pruefen re
 
 Keine Finanz-, Steuer- oder Rechtsberatung. Kein Abgleich mit dem SIX-Bankenstamm.
 
+## Swiss IDs
+
+Prüft Schweizer Nummern mit Prüfziffer und gibt die Normalform aus: UID und MWST-Nummer (CHE-123.456.789 MWST, Mod 11), AHV-Nummer (756.…, EAN-13), IBAN und QR-IBAN (37 Länder), Postleitzahl (Format, Liechtenstein erkannt) und Kantonskürzel in Deutsch, Französisch und Italienisch. Einzelwerte oder Listen, Text oder JSON. Nur formale Prüfung, kein Registerabgleich. Details: [plugins/swiss-ids](plugins/swiss-ids/README.md).
+
+```bash
+python3 plugins/swiss-ids/skills/swiss-ids/scripts/swiss_ids.py pruefen "CHE-123.456.788 MWST" CH9300762011623852957 8000 GE
+```
+
+## Swiss Kalender
+
+Feiertage pro Kanton nach dem Verzeichnis des Bundesamts für Justiz (inkl. Näfelser Fahrt, Jeûne genevois, Lundi du Jeûne, Sonderregeln in NE, UR, AR, AI), Werktage zählen und Fristende nach Art. 142 ZPO und Art. 77 f. OR berechnen, optional mit Gerichtsferien. Keine Rechtsberatung. Details: [plugins/swiss-kalender](plugins/swiss-kalender/README.md).
+
+```bash
+python3 plugins/swiss-kalender/skills/swiss-kalender/scripts/kalender.py frist 10.12.2026 30 tage ZH --stillstand-zpo
+```
+
+## Swiss Copy FR und Swiss Copy IT
+
+Gegenstücke zu Swiss Copy Core für die Westschweiz und das Tessin. Ein Lexikon mit Wortgruppen meldet Begriffe des Nachbarlands, die in der Schweiz falsch sind (soixante-dix → septante, carte grise → permis de circulation, patente di guida → licenza di condurre, S.r.l. → Sagl), als Fehler und regionale oder umgangssprachliche Formen als Hinweis. Dazu Formate und Korrespondenz mit Schweizer Grussformeln. Kein Hook. Details: [plugins/swiss-copy-fr](plugins/swiss-copy-fr/README.md), [plugins/swiss-copy-it](plugins/swiss-copy-it/README.md).
+
 ---
 
 ## English
 
-Claude plugins for Swiss writing and workflows. One collection, one marketplace. Plugins: **swiss-copy-core** (Swiss Standard German) and **swiss-qr-bill** (Swiss QR-bills).
+Claude plugins for Swiss writing and workflows. One collection, one marketplace. Plugins: **swiss-copy-core** (Swiss Standard German), **swiss-qr-bill** (Swiss QR-bills), **swiss-ids** (Swiss identifiers), **swiss-kalender** (cantonal holidays and deadlines), **swiss-copy-fr** and **swiss-copy-it** (French and Italian for Switzerland).
 
 ### Swiss Copy Core
 
@@ -177,6 +210,14 @@ Exit codes: 0 clean, 1 hints only (only with `--hints`), 2 errors, 3 usage or le
 Creates, checks and reads Swiss QR-bills following the SIX Implementation Guidelines QR-bill 2.4: IBAN and QR-IBAN, QR reference (QRR) and creditor reference (SCOR) with check digits, structured addresses, amount, currency, character set and length limits. Writes the Swiss QR Code payload (`.txt`) and, if the `qrbill` library is installed, the payment part as SVG.
 
 Add the marketplace with `/plugin marketplace add DanijelSljivo/swiss-ai-toolkit`, then install with `/plugin install swiss-qr-bill@swiss-ai-toolkit`, or upload `swiss-qr-bill.zip` from the latest release in claude.ai. The script runs locally with `python3` (3.9 or newer, standard library only) only when Claude creates, checks or reads a QR-bill. No hook; the script itself never accesses the network and only writes the requested `.txt` and `.svg` files next to the invoice JSON (`--ueberschreiben` also removes a stale `.svg`). The `referenz` command generates or checks QR and creditor references and writes nothing. Only if the user explicitly asks can Claude run `pip install qrbill`, which downloads packages from PyPI. Exit codes: 0 valid, 1 hints only, 2 errors, 3 usage, JSON or file error. Not financial or tax advice.
+
+### Swiss IDs, Swiss Kalender, Swiss Copy FR and IT
+
+- **swiss-ids** validates UID/VAT numbers, AHV/AVS numbers, IBAN and QR-IBAN, postcodes and canton codes, with check digits and canonical formatting. Formal checks only.
+- **swiss-kalender** lists public holidays per canton (Federal Office of Justice list), counts working days and computes deadlines under the Civil Procedure Code and Code of Obligations, optionally with court holidays. Not legal advice.
+- **swiss-copy-fr** and **swiss-copy-it** write and check French and Italian for Switzerland: septante/nonante, Swiss institutional terms instead of those of France or Italy, Swiss formats and correspondence. Lexicon with multi-word phrases; no hook.
+
+All scripts run locally with `python3` (3.9 or newer), standard library only, no network.
 
 ### Contributing, licence
 

@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Claude-Plugins für Schweizer Texte und Abläufe",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "plugins": [
     {
@@ -18,6 +18,30 @@
       "name": "swiss-qr-bill",
       "source": "./plugins/swiss-qr-bill",
       "description": "Schweizer QR-Rechnungen erstellen, prüfen und lesen: QR-IBAN, QR-Referenz, Creditor-Referenz und Swiss-QR-Code-Datensatz nach SIX IG QR-bill 2.4",
+      "version": "0.1.0"
+    },
+    {
+      "name": "swiss-ids",
+      "source": "./plugins/swiss-ids",
+      "description": "Schweizer Nummern prüfen: UID/MWST-Nummer, AHV-Nummer, IBAN und QR-IBAN, Postleitzahl und Kantone, mit Prüfziffern und Normalform",
+      "version": "0.1.0"
+    },
+    {
+      "name": "swiss-kalender",
+      "source": "./plugins/swiss-kalender",
+      "description": "Schweizer Feiertage pro Kanton, Werktage und Fristen berechnen: Ostern, kantonale Feiertage nach BJ-Verzeichnis, Fristende nach Wochenende und Feiertag, Gerichtsferien",
+      "version": "0.1.0"
+    },
+    {
+      "name": "swiss-copy-fr",
+      "source": "./plugins/swiss-copy-fr",
+      "description": "Westschweizer Französisch schreiben und prüfen: septante und nonante, Schweizer Begriffe, Formate, Korrespondenz",
+      "version": "0.1.0"
+    },
+    {
+      "name": "swiss-copy-it",
+      "source": "./plugins/swiss-copy-it",
+      "description": "Tessiner Italienisch schreiben und prüfen: Schweizer Begriffe (licenza di condurre, Sagl, AVS), Formate, Korrespondenz",
       "version": "0.1.0"
     }
   ]
