@@ -18,8 +18,8 @@ jobs:
     name: Versionen, Lexikon, Doku
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - name: Manifeste sind gültiges JSON
@@ -60,8 +60,8 @@ jobs:
     env:
       PYTHONUTF8: "1"
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
       - name: Swiss Copy Core
@@ -73,8 +73,8 @@ jobs:
     name: QR-Bill mit qrbill (SVG)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - name: qrbill installieren
@@ -87,8 +87,8 @@ jobs:
     needs: [pruefungen, tests]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - name: Zips bauen
@@ -98,7 +98,7 @@ jobs:
       - name: Inhalt anzeigen
         run: |
           for z in plugins/*/dist/*.zip; do echo "== $z"; unzip -l "$z"; done
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: skill-zips
           path: plugins/*/dist/*.zip
