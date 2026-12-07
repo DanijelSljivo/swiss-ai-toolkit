@@ -43,9 +43,14 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        python: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+        python: ["3.10", "3.11", "3.12", "3.13"]
         experimental: [false]
         include:
+          # Ubuntu 26.04 (ubuntu-latest) hat kein Python 3.9 mehr. 3.9 ist das System-Python von macOS
+          # und laut README die Mindestversion, deshalb auf 24.04 weiter testen.
+          - os: ubuntu-24.04
+            python: "3.9"
+            experimental: false
           - os: macos-latest
             python: "3.13"
             experimental: false
